@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Clean, minimal mockup of branding work on stationery",
+      "imageUrl": "https://picsum.photos/seed/hero1/1920/1080",
+      "imageHint": "branding mockup"
+    },
+    {
+      "id": "project-1",
+      "description": "Logo design on stationery",
+      "imageUrl": "https://picsum.photos/seed/p1/600/400",
+      "imageHint": "logo mockup"
+    },
+    {
+      "id": "project-2",
+      "description": "A sleek and modern poster design.",
+      "imageUrl": "https://picsum.photos/seed/p2/600/400",
+      "imageHint": "poster mockup"
+    },
+    {
+      "id": "project-3",
+      "description": "Elegant flyer for a natural cosmetics line.",
+      "imageUrl": "https://picsum.photos/seed/p3/600/400",
+      "imageHint": "flyer mockup"
+    },
+    {
+      "id": "project-4",
+      "description": "Surreal and evocative business card design.",
+      "imageUrl": "https://picsum.photos/seed/p4/600/400",
+      "imageHint": "business cards"
+    },
+    {
+      "id": "project-5",
+      "description": "Vibrant and engaging packaging mockup.",
+      "imageUrl": "https://picsum.photos/seed/p5/600/400",
+      "imageHint": "packaging mockup"
+    },
+    {
+      "id": "project-6",
+      "description": "A dynamic and modern billboard for a fitness app.",
+      "imageUrl": "https://picsum.photos/seed/p6/600/400",
+      "imageHint": "social media post"
+    },
+    {
+      "id": "about-1",
+      "description": "Creative shot of Reinhard Were working on design",
+      "imageUrl": "https://picsum.photos/seed/about1/600/700",
+      "imageHint": "LAPTOP ON OFFICE TABLE"
+    },
+    {
+      "id": "about-2",
+      "description": "Behind-the-scenes photo of a design process with sketches and a workspace",
+      "imageUrl": "https://picsum.photos/seed/about2/800/600",
+      "imageHint": "design sketches"
+    },
+    {
+      "id": "testimonial-bg",
+      "description": "Soft blur of a workspace or abstract navy pattern",
+      "imageUrl": "https://picsum.photos/seed/testimonialbg/1920/1080",
+      "imageHint": "abstract pattern"
+    }
+  ]
+}
